@@ -1,4 +1,4 @@
-# MODIFY — Find Your Frequency 🎧
+# MOODIFY — Find Your Frequency 🎧
 
 > **Feel it. Play it.**  
 > *From Hindi hits to Marathi melodies and English anthems — there's a soundtrack for every version of you.*
